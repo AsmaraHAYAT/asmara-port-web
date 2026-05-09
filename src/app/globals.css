@@ -1,0 +1,13 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --pink-bg: #f7e9ef;
+  --accent: #e11d48;
+}
+
+body {
+  background-color: var(--pink-bg);
+  font-family: 'Inter', sans-serif;
+}
